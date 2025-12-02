@@ -1,0 +1,128 @@
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 8x^6 with respect to x.", "output": "The derivative is 48x^5."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 1x^3 with respect to x.", "output": "The derivative is 3x^2."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 7x^4 dx.", "output": "The integral is x^5 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 10x^9 dx.", "output": "The integral is x^10 + C."}
+{"instruction": "What is the formula for this?", "input": "Area of a Circle", "output": "A = pi * r^2"}
+{"instruction": "What is the formula for this?", "input": "Distance Formula", "output": "d = sqrt((x2 - x1)^2 + (y2 - y1)^2)"}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 3x^7 with respect to x.", "output": "The derivative is 21x^6."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^2 with respect to x.", "output": "The derivative is 12x^1."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 4x^9 with respect to x.", "output": "The derivative is 36x^8."}
+{"instruction": "What is the derivative of this function?", "input": "sin(x)", "output": "The derivative of sin(x) is cos(x)."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "What is the derivative of this function?", "input": "tan(x)", "output": "The derivative of tan(x) is sec^2(x)."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^4 with respect to x.", "output": "The derivative is 20x^3."}
+{"instruction": "What is the formula for this?", "input": "Pythagorean Theorem", "output": "a^2 + b^2 = c^2"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 2x^4 dx.", "output": "The integral is 0x^5 + C."}
+{"instruction": "What is the derivative of this function?", "input": "ln(x)", "output": "The derivative of ln(x) is 1/x."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^10 with respect to x.", "output": "The derivative is 100x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^6 with respect to x.", "output": "The derivative is 30x^5."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 2x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 6x^1 dx.", "output": "The integral is 3x^2 + C."}
+{"instruction": "Provide the formula for the following concept.", "input": "Acceleration", "output": "The formula for Acceleration is a = (vf - vi) / t."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 3x^4 dx.", "output": "The integral is 0x^5 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 2x^10 with respect to x.", "output": "The derivative is 20x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 7x^2 with respect to x.", "output": "The derivative is 14x^1."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 10x^4 dx.", "output": "The integral is 2x^5 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 3x^4 dx.", "output": "The integral is 0x^5 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^3 dx.", "output": "The integral is x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 3x^8 with respect to x.", "output": "The derivative is 24x^7."}
+{"instruction": "Provide the formula for the following concept.", "input": "Momentum", "output": "The formula for Momentum is p = mv."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 9x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 12x^3 dx.", "output": "The integral is 3x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^6 with respect to x.", "output": "The derivative is 36x^5."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 1x^4 with respect to x.", "output": "The derivative is 4x^3."}
+{"instruction": "Find the derivative.", "input": "d/dx(sin(x))", "output": "cos(x)"}
+{"instruction": "Provide the formula for the following concept.", "input": "Potential Energy", "output": "The formula for Potential Energy is PE = mgh."}
+{"instruction": "What is the derivative of this function?", "input": "cos(x)", "output": "The derivative of cos(x) is -sin(x)."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^3 with respect to x.", "output": "The derivative is 30x^2."}
+{"instruction": "Provide the formula for the following concept.", "input": "Newton's Second Law", "output": "The formula for Newton's Second Law is F = ma (Force = mass * acceleration)."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 3x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^10 with respect to x.", "output": "The derivative is 50x^9."}
+{"instruction": "Provide the formula for the following concept.", "input": "Work", "output": "The formula for Work is W = Fd cos(theta)."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 8x^9 with respect to x.", "output": "The derivative is 72x^8."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 2x^7 with respect to x.", "output": "The derivative is 14x^6."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 3x^5 with respect to x.", "output": "The derivative is 15x^4."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^10 with respect to x.", "output": "The derivative is 50x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 4x^3 with respect to x.", "output": "The derivative is 12x^2."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 2x^1 dx.", "output": "The integral is x^2 + C."}
+{"instruction": "What is the derivative of this function?", "input": "e^x", "output": "The derivative of e^x is e^x."}
+{"instruction": "What is the formula for this?", "input": "Circumference of a Circle", "output": "C = 2 * pi * r"}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 4x^10 with respect to x.", "output": "The derivative is 40x^9."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Provide the formula for the following concept.", "input": "Power (Electrical)", "output": "The formula for Power (Electrical) is P = IV."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 7x^6 with respect to x.", "output": "The derivative is 42x^5."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^10 with respect to x.", "output": "The derivative is 100x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^8 with respect to x.", "output": "The derivative is 40x^7."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^9 with respect to x.", "output": "The derivative is 54x^8."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^3 dx.", "output": "The integral is x^4 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 2x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 7x^10 with respect to x.", "output": "The derivative is 70x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 9x^5 with respect to x.", "output": "The derivative is 45x^4."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^4 with respect to x.", "output": "The derivative is 20x^3."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^3 dx.", "output": "The integral is 2x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 1x^10 with respect to x.", "output": "The derivative is 10x^9."}
+{"instruction": "What is the formula for this?", "input": "Volume of a Sphere", "output": "V = (4/3) * pi * r^3"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^1 dx.", "output": "The integral is 2x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 5x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^8 with respect to x.", "output": "The derivative is 80x^7."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "What is the formula for this?", "input": "Area of a Triangle", "output": "A = 0.5 * base * height"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 12x^3 dx.", "output": "The integral is 3x^4 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 7x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 6x^4 dx.", "output": "The integral is x^5 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 7x^8 with respect to x.", "output": "The derivative is 56x^7."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 7x^8 with respect to x.", "output": "The derivative is 56x^7."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 4x^5 with respect to x.", "output": "The derivative is 20x^4."}
+{"instruction": "Provide the formula for the following concept.", "input": "Velocity", "output": "The formula for Velocity is v = d/t."}
+{"instruction": "Provide the formula for the following concept.", "input": "Kinetic Energy", "output": "The formula for Kinetic Energy is KE = 0.5 * m * v^2."}
+{"instruction": "What is the formula for this?", "input": "Quadratic Formula", "output": "x = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^3 dx.", "output": "The integral is 2x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 7x^2 with respect to x.", "output": "The derivative is 14x^1."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 8x^9 with respect to x.", "output": "The derivative is 72x^8."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 10x^4 dx.", "output": "The integral is 2x^5 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^4 with respect to x.", "output": "The derivative is 40x^3."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 6x^1 dx.", "output": "The integral is 3x^2 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 8x^9 with respect to x.", "output": "The derivative is 72x^8."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 3x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Find the derivative.", "input": "d/dx(cos(x))", "output": "-sin(x)"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 12x^3 dx.", "output": "The integral is 3x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^4 with respect to x.", "output": "The derivative is 24x^3."}
+{"instruction": "Find the derivative.", "input": "d/dx(e^x)", "output": "e^x"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 9x^9 dx.", "output": "The integral is 0x^10 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 9x^4 dx.", "output": "The integral is x^5 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^3 with respect to x.", "output": "The derivative is 18x^2."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^3 dx.", "output": "The integral is x^4 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^3 dx.", "output": "The integral is 2x^4 + C."}
+{"instruction": "Provide the formula for the following concept.", "input": "Density", "output": "The formula for Density is rho = m/V."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^1 dx.", "output": "The integral is 2x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 7x^4 dx.", "output": "The integral is x^5 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 4x^8 with respect to x.", "output": "The derivative is 32x^7."}
+{"instruction": "Find the derivative.", "input": "d/dx(ln(x))", "output": "1/x"}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 12x^3 dx.", "output": "The integral is 3x^4 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 6x^1 dx.", "output": "The integral is 3x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 12x^3 dx.", "output": "The integral is 3x^4 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^3 dx.", "output": "The integral is x^4 + C."}
+{"instruction": "What is the formula for this?", "input": "Slope Formula", "output": "m = (y2 - y1) / (x2 - x1)"}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 9x^10 with respect to x.", "output": "The derivative is 90x^9."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 12x^3 dx.", "output": "The integral is 3x^4 + C."}
+{"instruction": "Provide the formula for the following concept.", "input": "Ohm's Law", "output": "The formula for Ohm's Law is V = IR."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^9 with respect to x.", "output": "The derivative is 90x^8."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 9x^10 with respect to x.", "output": "The derivative is 90x^9."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^1 dx.", "output": "The integral is 4x^2 + C."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 8x^3 dx.", "output": "The integral is 2x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 4x^7 with respect to x.", "output": "The derivative is 28x^6."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^10 with respect to x.", "output": "The derivative is 50x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 1x^5 with respect to x.", "output": "The derivative is 5x^4."}
+{"instruction": "Find the derivative.", "input": "d/dx(tan(x))", "output": "sec^2(x)"}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^3 with respect to x.", "output": "The derivative is 18x^2."}
+{"instruction": "Solve the integral.", "input": "Find the indefinite integral of 4x^3 dx.", "output": "The integral is x^4 + C."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 6x^10 with respect to x.", "output": "The derivative is 60x^9."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 5x^6 with respect to x.", "output": "The derivative is 30x^5."}
+{"instruction": "Solve the following calculus problem.", "input": "Find the derivative of 10x^6 with respect to x.", "output": "The derivative is 60x^5."}

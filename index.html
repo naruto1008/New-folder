@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <div class="splash-logo">AI COMPANION</div>
+            <div class="splash-loader"></div>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <!-- Sidebar (Left) -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <button class="new-chat-btn" id="new-chat-btn">
+                    <span>+ New chat</span>
+                </button>
+                <button id="close-sidebar" class="icon-btn mobile-only" style="display:none;">✕</button>
+            </div>
+
+            <div class="history-list" id="history-list">
+                <!-- History Items -->
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="clear-history-btn" class="icon-btn" style="width:100%; text-align:left; font-size:0.9rem;">
+                    🗑️ Clear conversations
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header: Settings (Left), Title (Center), Companion (Right) -->
+            <header class="chat-header">
+                <div class="header-left">
+                    <button id="menu-btn" class="icon-btn">☰</button> <!-- Sidebar Toggle -->
+                    <button id="settings-btn" class="icon-btn" title="Settings">⚙️</button>
+                </div>
+
+                <div class="model-selector" style="font-weight: 800; letter-spacing: 1px;">
+                    A.I COMPANION
+                </div>
+
+                <div class="header-right">
+                    <button id="companion-btn" class="icon-btn" title="Companion Mode">📱</button>
+                </div>
+            </header>
+
+            <!-- Chat Area -->
+            <div id="chat-container" class="chat-container">
+                <div id="welcome-text" class="welcome-text">
+                    Hi, Have a Nice Day
+                </div>
+                <!-- Messages go here -->
+            </div>
+
+            <!-- Input Area -->
+            <footer class="input-area">
+                <div class="input-wrapper">
+                    <button id="upload-btn" class="icon-btn" title="Upload File">📎</button>
+                    <input type="file" id="file-input" style="display: none;">
+
+                    <textarea id="user-input" rows="1" placeholder="Send a message..."></textarea>
+
+                    <div class="input-actions">
+                        <button id="mic-btn" class="icon-btn" title="Voice Input">🎤</button>
+                        <button id="send-btn" class="send-btn" title="Send">➤</button>
+                    </div>
+                </div>
+                <div style="text-align: center; font-size: 0.75rem; color: var(--text-secondary); margin-top: 10px;">
+                    AI can make mistakes. Consider checking important information.
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Settings</h2>
+                <button id="close-settings" class="icon-btn">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="setting-item">
+                    <label>Theme</label>
+                    <select id="theme-select">
+                        <option value="default">Default (Dark)</option>
+                        <option value="midnight">Midnight</option>
+                        <option value="ocean">Ocean</option>
+                        <option value="forest">Forest</option>
+                        <option value="sunset">Sunset</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label>Voice (TTS)</label>
+                    <select id="voice-select">
+                        <option value="">Default</option>
+                    </select>
+                    <button id="test-voice-btn" style="margin-top:5px; padding:5px;">Test Voice</button>
+                </div>
+                <div class="setting-item">
+                    <label>
+                        <input type="checkbox" id="tts-toggle"> Enable Text-to-Speech
+                    </label>
+                </div>
+                <div class="setting-item">
+                    <label>System Prompt (Personality)</label>
+                    <textarea id="system-prompt" rows="3"
+                        style="width:100%; padding:8px; border-radius:5px; border:1px solid var(--border-color); background:var(--input-bg); color:var(--text-primary); resize:vertical;"
+                        placeholder="You are a helpful AI assistant..."></textarea>
+                </div>
+                <div class="setting-item">
+                    <label>Creativity (Temperature): <span id="temp-value">0.7</span></label>
+                    <input type="range" id="temp-slider" min="0.1" max="1.5" step="0.1" value="0.7" style="width:100%;">
+                </div>
+                <div class="setting-item">
+                    <label>
+                        <input type="checkbox" id="neon-toggle"> Enable Neon Glow
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

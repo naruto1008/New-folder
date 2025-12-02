@@ -1,0 +1,14 @@
+transformers>=4.35.0
+accelerate>=0.20.3
+datasets>=2.13.0
+peft>=0.4.0
+bitsandbytes>=0.40.0
+torch>=2.1.0
+sentencepiece
+tokenizers
+fastapi
+uvicorn[standard]
+pydantic
+gradio>=3.40
+safetensors
+protobuf

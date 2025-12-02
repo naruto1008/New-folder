@@ -1,0 +1,72 @@
+/* Splash Screen */
+#splash-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.8s ease-out;
+}
+
+.splash-content {
+    text-align: center;
+}
+
+.splash-logo {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5),
+        0 0 20px rgba(255, 255, 255, 0.3),
+        0 0 30px rgba(0, 255, 255, 0.5),
+        0 0 40px rgba(0, 255, 255, 0.3);
+    animation: pulse-neon 1.5s infinite alternate;
+    margin-bottom: 20px;
+}
+
+.splash-loader {
+    width: 50px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #00ffff, transparent);
+    background-size: 200% 100%;
+    animation: loading-scan 1.5s linear infinite;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+@keyframes pulse-neon {
+    from {
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.5),
+            0 0 20px rgba(255, 255, 255, 0.3),
+            0 0 30px rgba(0, 255, 255, 0.5),
+            0 0 40px rgba(0, 255, 255, 0.3);
+        opacity: 0.8;
+    }
+
+    to {
+        text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+            0 0 30px rgba(255, 255, 255, 0.5),
+            0 0 40px rgba(0, 255, 255, 0.8),
+            0 0 50px rgba(0, 255, 255, 0.5),
+            0 0 60px rgba(0, 255, 255, 0.3);
+        opacity: 1;
+    }
+}
+
+@keyframes loading-scan {
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* ... existing styles ... */
